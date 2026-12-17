@@ -1,6 +1,6 @@
 {
-  "studio": "1.0.6",
-  "notes": "Kusang sinusuri at naaalala na ng Settings kung gumagana ang AI. Hindi mo na kailangang pindutin ang Subukan.",
+  "studio": "1.0.7",
+  "notes": "Puwede nang kopyahin ang script kahit Gemini ang voice-over, para magamit sa ElevenLabs o ibang voice app.",
   "app": "1.0.1",
   "appUrl": "https://github.com/JingKitWEB/jingkit-studio",
   "appNotes": ""
