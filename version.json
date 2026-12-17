@@ -1,6 +1,6 @@
 {
-  "studio": "1.0.8",
-  "notes": "Ibinalik sa dati: inalis ang Kopyahin ang script sa Gemini voice-over.",
+  "studio": "1.0.9",
+  "notes": "Upload (sariling MP3, hal. ElevenLabs) na ang default na voice-over. Puwede pa ring piliin ang Gemini sa Settings.",
   "app": "1.0.1",
   "appUrl": "https://github.com/JingKitWEB/jingkit-studio",
   "appNotes": ""
