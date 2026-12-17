@@ -1,6 +1,6 @@
 {
-  "studio": "1.0.2",
-  "notes": "Bagong Settings: ang API key lang ng napiling AI ang ipinapakita, at may paliwanag kung libre o may bayad ang bawat isa.",
+  "studio": "1.0.3",
+  "notes": "Mas protektado na ang studio: may copyright at mas mahirap nang kopyahin ang code.",
   "app": "1.0.1",
   "appUrl": "https://github.com/JingKitWEB/jingkit-studio",
   "appNotes": ""
