@@ -1,6 +1,6 @@
 {
-  "studio": "1.0.7",
-  "notes": "Puwede nang kopyahin ang script kahit Gemini ang voice-over, para magamit sa ElevenLabs o ibang voice app.",
+  "studio": "1.0.8",
+  "notes": "Ibinalik sa dati: inalis ang Kopyahin ang script sa Gemini voice-over.",
   "app": "1.0.1",
   "appUrl": "https://github.com/JingKitWEB/jingkit-studio",
   "appNotes": ""
