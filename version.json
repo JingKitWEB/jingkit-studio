@@ -1,7 +1,7 @@
 {
-  "studio": "1.1.0",
-  "notes": "Puwede ka nang pumili sa mismong Script at Voice-over kung Manual (ElevenLabs) o Gemini ang gagawa ng boses.",
-  "app": "1.0.1",
-  "appUrl": "https://github.com/JingKitWEB/jingkit-studio",
-  "appNotes": ""
+ "studio": "1.2.0",
+ "notes": "Bagong kulay: Horror Red theme",
+ "app": "1.0.1",
+ "appUrl": "https://github.com/JingKitWEB/jingkit-studio",
+ "appNotes": ""
 }
